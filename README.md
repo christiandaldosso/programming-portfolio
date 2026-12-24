@@ -1,14 +1,14 @@
 # Programming Portfolio
 
-A collection of selected student programming projects, organized by technology. The repository focuses on complete, understandable projects rather than every exercise from the original lesson folders.
+A collection of selected student projects built with HTML, CSS, JavaScript, and Python. The projects include a multi-page website, interactive browser-based applications, and command-line programs. Each project is organized in its own folder with the files needed to explore or run it.
 
 ## Projects
 
 ### Web development
-- [Friendly Farms](websites/friendly-farms/) — a responsive, multi-page farm website concept built with HTML, CSS, and JavaScript. Local images are included in the project's `assets/images/` folder.
+- [Friendly Farms](websites/friendly-farms/) — a multi-page farm website concept with product pages, a photo gallery, and locally stored images.
 
 ### JavaScript
-- [Interactive Checklist](javascript/interactive-checklist/) — add items, mark them complete, and remove them.
+- [Interactive Checklist](javascript/interactive-checklist/) — add tasks, mark them complete, and remove them.
 - [Two-Player Dice Game](javascript/two-player-dice-game/) — a turn-based dice game with two players, round scoring, and a win condition.
 
 ### Python
