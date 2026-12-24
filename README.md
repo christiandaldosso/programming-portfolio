@@ -22,11 +22,3 @@ A collection of selected student programming projects, organized by technology. 
 - **Python projects:** run `python main.py` from the relevant project folder.
 
 No build tools or third-party Python packages are required.
-
-## Notes
-
-These are student portfolio projects and demonstrations. The Friendly Farms website is a fictional front-end concept; its sample product prices and purchase confirmation are not real transactions. The JavaScript projects run locally in the browser. The Python projects run in a terminal and do not connect to a server or database.
-
-## Optional: publish the browser projects with GitHub Pages
-
-The root `index.html` is a simple portfolio landing page. After the repository is on GitHub, you can publish it from **Settings → Pages** by choosing the `main` branch and the `/ (root)` folder. The Friendly Farms, checklist, and dice-game links will then open their project pages. Python projects remain terminal programs and cannot run directly in a browser.
