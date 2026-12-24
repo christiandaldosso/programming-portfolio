@@ -1,4 +1,11 @@
+# Python cache folders created when running the Python projects
 __pycache__/
+
+# Compiled Python bytecode files
 *.py[cod]
+
+# macOS Finder metadata files
 .DS_Store
+
+# Windows thumbnail cache files
 Thumbs.db
