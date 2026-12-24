@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple interactive checklist built with JavaScript.">
+  <title>Interactive Checklist</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <p class="eyebrow">JavaScript project</p>
+      <h1>My Checklist</h1>
+      <p class="intro">Add tasks, mark completed items, and remove anything you no longer need.</p>
+    </header>
+
+    <form id="item-form" class="entry-form">
+      <label for="item-input">New item</label>
+      <div class="entry-row">
+        <input id="item-input" name="item" type="text" maxlength="100" placeholder="e.g. Finish homework" autocomplete="off" required>
+        <button type="submit">Add item</button>
+      </div>
+    </form>
+
+    <p id="list-status" class="list-status" aria-live="polite">Your list is empty. Add your first item above.</p>
+    <ul id="item-list" class="item-list" aria-label="Checklist items"></ul>
+  </main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Friendly Farms | Demo</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      const item = new URLSearchParams(window.location.search).get("item");
+      document.getElementById("selected-item").textContent = item || "a sample item";
+    });
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/images/images.jpg" alt="" width="44" height="44">
+      <span>Friendly Farms</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="background.html">Our Story</a>
+    </nav>
+  </header>
+
+  <main class="content-section confirmation">
+    <p class="eyebrow">Website demonstration</p>
+    <h1>Thanks for trying the demo.</h1>
+    <p>You selected <strong id="selected-item">a sample item</strong>.</p>
+    <p><strong>No order has been placed and no payment has been processed.</strong> This page only demonstrates navigation between website pages.</p>
+    <a class="button" href="products.html">Return to products</a>
+  </main>
+
+  <footer class="site-footer">
+    <p>Friendly Farms · Student web project</p>
+  </footer>
+</body>
+</html>

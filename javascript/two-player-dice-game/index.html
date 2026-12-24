@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A two-player turn-based dice game built with JavaScript.">
+  <title>Two-Player Dice Game</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="game-header">
+      <p class="eyebrow">JavaScript project</p>
+      <h1>Two-Player Dice Game</h1>
+      <p class="rules">Roll two dice to build your round score. If either die shows 1 or 6, your turn ends and your round points are lost. Choose <strong>Hold</strong> to add your round points to your total and pass the turn. First to 50 wins.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Player scores">
+      <article class="player-card active" id="player-one-card">
+        <p class="player-label">Player 1</p>
+        <p class="total-score" id="player-one-score">0</p>
+        <p class="turn-indicator" id="player-one-turn">Your turn</p>
+      </article>
+      <article class="player-card" id="player-two-card">
+        <p class="player-label">Player 2</p>
+        <p class="total-score" id="player-two-score">0</p>
+        <p class="turn-indicator" id="player-two-turn">Waiting</p>
+      </article>
+    </section>
+
+    <section class="round-panel" aria-live="polite">
+      <p class="small-label">Dice rolled</p>
+      <p class="dice-values" id="dice-values">—</p>
+      <p class="small-label">Current round score</p>
+      <p class="round-score" id="round-score">0</p>
+      <p class="game-message" id="game-message">Player 1 starts. Good luck!</p>
+    </section>
+
+    <div class="controls">
+      <button type="button" id="roll-button">Roll</button>
+      <button type="button" id="hold-button" class="secondary">Hold</button>
+      <button type="button" id="restart-button" class="quiet">Restart</button>
+    </div>
+  </main>
+</body>
+</html>
